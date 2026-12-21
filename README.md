@@ -105,6 +105,13 @@ heirygen can write the boilerplate.</p>
 
 </td>
 <td width="50%" valign="top">
+
+<h4><a href="https://github.com/lucaf/depmag">DepMag</a> &nbsp;<sub>Go</sub></h4>
+<p>Dependency analysis for Go. It ranks direct
+dependencies by the packages they own, shows what dropping one would actually remove
+and what stays reachable through others, and finds which dependencies keep an indirect
+module or package in the build.</p>
+
 </td>
 </tr>
 </table>
