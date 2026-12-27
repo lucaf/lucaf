@@ -106,7 +106,7 @@ heirygen can write the boilerplate.</p>
 </td>
 <td width="50%" valign="top">
 
-<h4><a href="https://github.com/lucaf/depmag">DepMag</a> &nbsp;<sub>Go</sub></h4>
+<h4><a href="https://github.com/lucaf/depmag">DepMag</a> &nbsp;<sub>Go</sub> &nbsp;<img src="https://img.shields.io/badge/work_in_progress-9a6700?style=flat-square" alt="Work in progress" align="top"></h4>
 <p>Dependency analysis for Go. It ranks direct
 dependencies by the packages they own, shows what dropping one would actually remove
 and what stays reachable through others, and finds which dependencies keep an indirect
